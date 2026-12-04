@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 CLASH ROYALE · MAZOS
 Proyecto final de PHP y MySQL
 Alumno/a: escribe aquí tu nombre y apellidos antes de entregar.
@@ -158,3 +159,10 @@ ENTREGA
 La carpeta del proyecto debe permanecer con el nombre clash_royale.
 Escribe tu nombre arriba y cambia el nombre del ZIP por el que te pida
 el profesor: nombreapellido_projecte_final.zip.
+=======
+# Projecte final PHP IAW
+## Gonzalo Sanz i Aniol Bes
+
+Curs: ASIX 2 B  
+Assignatura: IAW  
+>>>>>>> fbe8b0161ed50109247936f3707e291da115a33e

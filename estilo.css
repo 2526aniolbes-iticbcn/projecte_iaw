@@ -1,0 +1,30 @@
+/* ESTILO ÚNICO: pequeño, sin librerías ni recursos externos. */
+* { box-sizing: border-box; } /* Incluye bordes y relleno dentro del ancho de cada elemento. */
+body { margin: 0; background: #f1f5f9; color: #182940; font: 16px/1.5 Arial, sans-serif; } /* Define el aspecto general. */
+header { background: #123665; color: white; padding: 20px max(20px, calc((100% - 980px) / 2)); } /* Dibuja la cabecera azul y la alinea con el contenido. */
+header strong { font-size: 24px; } /* Destaca el nombre del proyecto. */
+header a { color: white; } /* Mantiene legibles los enlaces de la cabecera. */
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; } /* Coloca el menú en fila y lo adapta a pantallas estrechas. */
+main { max-width: 1020px; margin: 24px auto; padding: 0 20px 28px; } /* Centra el contenido y deja espacio alrededor. */
+a { color: #124b8d; text-underline-offset: 3px; } /* Da un color reconocible a los enlaces. */
+h1 { font-size: 28px; } /* Marca el título principal de cada página. */
+h2 { font-size: 20px; margin-top: 0; } /* Distingue los títulos de formularios y mazos. */
+.panel { background: white; padding: 18px; margin: 18px 0; border: 1px solid #cbd5e1; border-radius: 8px; } /* Agrupa cada formulario o mazo. */
+label { display: block; margin: 10px 0; } /* Separa cada campo del formulario. */
+input:not([type=checkbox]):not([type=hidden]), select, textarea { display: block; width: 100%; max-width: 520px; margin-top: 4px; padding: 9px; border: 1px solid #8495ab; border-radius: 4px; font: inherit; } /* Unifica los campos de entrada. */
+textarea { min-height: 76px; resize: vertical; } /* Permite ampliar los textos sin romper el ancho. */
+button, .boton { display: inline-block; background: #174f87; color: white; padding: 9px 14px; border: 0; border-radius: 4px; cursor: pointer; font: inherit; text-decoration: none; } /* Da el mismo aspecto a botones y enlaces principales. */
+button:hover, .boton:hover { background: #103b68; } /* Indica cuándo el cursor está sobre una acción. */
+.peligro { background: #a32935; } /* Diferencia visualmente las acciones de eliminación. */
+.en-linea { display: inline; margin: 0; } /* Mantiene pequeños formularios dentro de la fila de acciones. */
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; } /* Separa editar, guardar, cancelar y eliminar. */
+.tabla { overflow-x: auto; } /* Permite desplazar una tabla en pantallas pequeñas. */
+table { width: 100%; border-collapse: collapse; background: white; } /* Distribuye las columnas del catálogo. */
+th, td { padding: 10px; border-bottom: 1px solid #d7e0ea; text-align: left; vertical-align: top; overflow-wrap: anywhere; } /* Alinea y separa las celdas. */
+th { background: #e1eaf4; } /* Distingue los títulos de las columnas. */
+fieldset { border: 1px solid #cbd5e1; margin: 16px 0; } /* Agrupa la selección de cartas del mazo. */
+.seleccion { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 4px 18px; } /* Ordena las casillas sin JavaScript. */
+.seleccion label { margin: 4px 0; } /* Reduce el espacio entre cartas seleccionables. */
+.aviso { padding: 12px; background: #e2f4e9; border-left: 4px solid #287348; } /* Identifica una operación correcta. */
+.error { padding: 14px; background: #fce8e8; border-left: 4px solid #a32935; } /* Resalta el motivo de un error. */
+:focus-visible { outline: 3px solid #d79a22; outline-offset: 3px; } /* Hace visible la navegación con teclado. */
